@@ -1,4 +1,4 @@
-**### Grants:**
+### **Grants:**
 
 - LMCC
 - Creative Capital
