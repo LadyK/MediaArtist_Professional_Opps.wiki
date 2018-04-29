@@ -1,3 +1,5 @@
+[- Residency Unlimited](http://www.residencyunlimited.org/) International listing of residencies
+
 ### **United States**
 
 [- Rhizome](http://rhizome.org/program/)
@@ -16,11 +18,15 @@
 
 [- New Inc](http://www.newinc.org/)
 
+[- BRIC Arts](https://www.bricartsmedia.org/artist-opportunities)
+
 [- Anderson Ranch](https://www.andersonranch.org/programs/artists-in-residence-program/) 
 
 [- The Frank-Ratchye STUDIO for Creative Inquiry at Carnegie Mellon ](http://studioforcreativeinquiry.org/)
 
 [- IEM – Institute of Electronic Music and Acoustics](https://iem.kug.ac.at/institut-fuer-elektronische-musik-und-akustik-iem.html)
+
+[Beamis](http://www.bemiscenter.org/residency/artist-in-residence-open-call.html)
 
 
 ### **United Kingdom**
