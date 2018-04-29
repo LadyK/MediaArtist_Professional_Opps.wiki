@@ -43,6 +43,8 @@
 
 [- ElectroFringe Festival](https://www.electrofringe.net/) Australia 
 
+[- Radical Networks](http://radicalnetworks.org/) New York
+
 ### **A Bit More Main Stream**
 - Art Miami
 - Art Basel
