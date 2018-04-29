@@ -41,6 +41,8 @@
 
 [- Currents New Media Festival](https://currentsnewmedia.org/) Santa Fe
 
+[- ElectroFringe Festival](https://www.electrofringe.net/) Australia 
+
 ### **A Bit More Main Stream**
 - Art Miami
 - Art Basel
