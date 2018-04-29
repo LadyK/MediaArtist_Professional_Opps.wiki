@@ -1,17 +1,26 @@
 ### **United States**
 
-- Rhizome
+[- Rhizome](http://rhizome.org/program/)
 
-- AutoDesk
+[- Pier 9 (Autodesk)](https://www.autodesk.com/pier-9/residency/home)
 
-- Headlands
+[- Headlands](http://www.headlands.org/)
 
-- MacDowel
+[- Macdowell Colony](http://www.macdowellcolony.org/)
 
-- LMCC
+[- HarvestWorks](http://www.harvestworks.org/)
 
-- Eyebeam
+[- LMCC](https://lmcc.net/resources/artist-residencies/)
 
+[- Eyebeam](https://www.eyebeam.org/)
+
+[- New Inc](http://www.newinc.org/)
+
+[- Anderson Ranch](https://www.andersonranch.org/programs/artists-in-residence-program/) 
+
+[- The Frank-Ratchye STUDIO for Creative Inquiry at Carnegie Mellon ](http://studioforcreativeinquiry.org/)
+
+[- IEM – Institute of Electronic Music and Acoustics](https://iem.kug.ac.at/institut-fuer-elektronische-musik-und-akustik-iem.html)
 
 
 ### **United Kingdom**
