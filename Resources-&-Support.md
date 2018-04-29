@@ -6,6 +6,8 @@
 
 [- NYFA](https://www.nyfa.org/)
 
+[- National Endowment For the Arts](https://www.arts.gov/grants-organizations/art-works/media-arts)
+
 ## **Commissions**
 
 [- Click Festival](https://www.clickfestival.dk) 
@@ -27,6 +29,8 @@
 
 [- The Future Captain's Travels](http://www.capitainefutur.voyage/)
 
+[Artists' Trust](https://artisttrust.org)
+
 
 ## **Sites**
 
@@ -37,6 +41,6 @@
 
 [- Creative Applications](http://www.creativeapplications.net/job-board/)
 
-## **Grants & Awards**
+## **Awards**
 
 [- Prix Arts (Ars Electronica)](https://www.aec.at/prix/en/)
