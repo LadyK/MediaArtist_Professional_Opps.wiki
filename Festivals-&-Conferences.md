@@ -39,6 +39,8 @@
 
 [- 404 Festival](http://www.404festival.com/?lang=en) Argentina 
 
+[- Currents New Media Festival](https://currentsnewmedia.org/) Santa Fe
+
 ### **A Bit More Main Stream**
 - Art Miami
 - Art Basel
