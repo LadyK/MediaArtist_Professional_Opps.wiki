@@ -45,6 +45,8 @@
 
 [- Radical Networks](http://radicalnetworks.org/) New York
 
+[- Zero1 SJ Festival](http://www.zero1biennial.org/)
+
 ### **A Bit More Main Stream**
 - Art Miami
 - Art Basel
